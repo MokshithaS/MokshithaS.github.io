@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cybersecurity portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a cybersecurity professional. Visitors read about experience, certifications, education, projects and writing. Clean editorial layout with a navy header, also usable as an online CV or resume site.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fa;--ink:#14213d;--soft:#4a5670;--line:#d3dae6;--band:#14213d;--bandink:#f5f7fa;--accent:#00796b;--mark:#ffc857;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1626;--ink:#e8edf7;--soft:#a9b4cc;--line:#2a3652;--band:#1a2744;--accent:#4fd1bd}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1626;--ink:#e8edf7;--soft:#a9b4cc;--line:#2a3652;--band:#1a2744;--accent:#4fd1bd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
+header{background:var(--band);color:var(--bandink);padding:1.5rem 0 3.5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-bottom:3.5rem}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,6vw,3.6rem);max-width:18ch}
+header p{max-width:38rem}
+.name{color:var(--mark);font-weight:600;margin:0 0 .5rem}
+section{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;padding:2.75rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.3rem}
+h3{font-size:1.05rem}
+.when{color:var(--soft);margin:.15rem 0 .75rem}
+article+article{margin-top:1.75rem}
+ul{padding-left:1.1rem;margin:.5rem 0}
+li{margin-bottom:.35rem}
+p{margin:.4rem 0}
+.result{border-left:5px solid var(--accent);padding-left:1rem;font-weight:600}
+footer{padding:2rem 0}
+@media(max-width:40rem){section{grid-template-columns:1fr}}
+
+header{position:relative;padding-bottom:5rem;background:radial-gradient(ellipse at 85% 20%,#00796b99,transparent 55%),linear-gradient(150deg,#0d1730,#1d2f59);color:#f5f7fa}
+header::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff22 1px,transparent 1.5px);background-size:22px 22px;-webkit-mask-image:linear-gradient(100deg,transparent 45%,#000);mask-image:linear-gradient(100deg,transparent 45%,#000);pointer-events:none}
+header .wrap{position:relative;z-index:1}
+nav{justify-content:flex-end;font-weight:600}
+nav a{text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--mark)}
+h1{letter-spacing:-.025em;margin:.25rem 0 1.25rem}
+header p{color:#cdd8ee}
+header .name{color:var(--mark);font-size:1.25rem}
+.btn{display:inline-block;margin-top:1.25rem;background:var(--mark);color:#14213d;font-weight:600;text-decoration:none;padding:.7rem 1.4rem;border-radius:2rem}
+section{border:0;border-top:1px solid var(--line);padding:4rem 0;gap:2rem}
+
+h2{font-size:1.6rem;letter-spacing:-.02em}
+h2::after{content:"";display:block;width:2.5rem;height:4px;background:var(--accent);margin-top:.6rem;border-radius:2px}
+#experience article{position:relative;border-left:2px solid var(--line);padding-left:1.75rem}
+#experience article+article{margin:0;padding-top:2rem}
+#experience article::before{content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+#experience article+article::before{top:2.35rem}
+.result{background:color-mix(in srgb,var(--accent) 11%,transparent);padding:.9rem 1.1rem;border-radius:0 .5rem .5rem 0;margin:1rem 0}
+li::marker{color:var(--accent)}
+#projects>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem}
+#projects article{margin:0;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:.6rem;padding:1.25rem}
+#writing>div{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:1.5rem}
+:root{--card:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#172139}}
+:root[data-theme="dark"]{--card:#172139}
+footer{border-top:1px solid var(--line);color:var(--soft)}
+@media(max-width:40rem){nav{justify-content:flex-start}section{gap:1.25rem;padding:2.75rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"],:root[data-theme="light"]{color-scheme:dark;--bg:#0a0908;--ink:#f3ecdc;--soft:#b5a98c;--line:#3a3220;--accent:#d4af37;--mark:#e8c766;--card:#14120e}
+header{background:radial-gradient(ellipse at 85% 15%,#d4af3740,transparent 55%),#000;border-bottom:1px solid var(--accent);color:var(--ink)}
+header::after{background-image:radial-gradient(#d4af3766 1px,transparent 1.5px)}
+header p{color:#d8cfb8}
+h1,h2{color:var(--mark)}
+.btn{background:linear-gradient(120deg,#f0d77a,#c99a2e);color:#0a0908}
+
+.scene{position:absolute;right:2rem;top:45%;width:170px;height:170px;perspective:700px}
+.cube{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:spin 18s linear infinite}
+.cube{--z:85px}@media(max-width:52rem){.cube{--z:60px}}
+.cube div{position:absolute;inset:0;border:2px solid #d4af37;background:#d4af3714;display:grid;place-items:center}
+.cube svg{width:55%}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+header h1,header p{max-width:min(34rem,100%)}
+#projects article{transition:transform .2s;transform-style:preserve-3d;box-shadow:0 14px 28px #000a}
+.art{width:100%;height:auto;margin-bottom:1rem;fill:none;stroke:#d4af37;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:52rem){.scene{position:relative;top:0;right:0;margin:3rem auto 0;width:120px;height:120px}}
+@media(prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-20deg) rotateY(35deg)}}
+.ghost{background:none;border:1px solid var(--accent);color:var(--mark);margin-left:.5rem}
+.stats{list-style:none;padding:0;margin:2.5rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:1.25rem;margin:0;color:var(--soft)}
+.stats strong{display:block;font:700 1.5rem Sora,system-ui,sans-serif;color:var(--mark)}
+.skills div+div{margin-top:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips span{border:1px solid var(--line);border-radius:2rem;padding:.25rem .85rem}
+dialog{margin:auto;background:var(--card);color:var(--ink);border:1px solid var(--accent);border-radius:1rem;padding:0;width:min(24rem,90vw)}
+dialog::backdrop{background:#000c}
+dialog>*{margin-left:1.5rem;margin-right:1.5rem}
+dialog h2{margin-top:1.5rem;margin-bottom:1rem}
+dialog form{margin-bottom:1.5rem}
+dialog .btn{border:0;cursor:pointer;font:inherit;font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav>
+<p class="name">Your Name</p>
+<h1>I find security gaps and help teams close them.</h1>
+<p>Security+ certified analyst with hands-on experience in vulnerability management, application security and regulatory compliance. Now studying for an MSc in Computer Science (Adaptive Cybersecurity) at the University of Galway.</p>
+<a class="btn" href="#contact" id="touch">Get in touch</a> <a class="btn ghost" href="#experience">See my experience</a>
+<div class="scene" aria-hidden="true"><div class="cube"><div style="transform:rotateY(0deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div><div style="transform:rotateY(90deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div><div style="transform:rotateY(180deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div><div style="transform:rotateY(270deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div><div style="transform:rotateX(90deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div><div style="transform:rotateX(-90deg) translateZ(var(--z))"><svg viewBox="0 0 48 48" fill="none" stroke="#e8c766" stroke-width="2.5" aria-hidden="true"><path d="M24 4 8 10v12c0 11 7 18 16 22 9-4 16-11 16-22V10Z"/><path d="M18 24h12v9H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg></div></div></div>
+</div></header>
+<main class="wrap">
+<ul class="stats"><li><strong>85 → 90+</strong>SecurityScorecard rating</li><li><strong>Security+</strong>CompTIA certified</li><li><strong>ISO 27001</strong>Lead Auditor</li><li><strong>MCRTA</strong>Multi-cloud red team</li></ul>
+<section id="experience"><h2>Experience</h2><div>
+<article><h3>Information Security Analyst, Equitas</h3><p class="when">July 2025 to August 2026</p>
+<p class="result">Raised the organisation’s SecurityScorecard rating from 85 to over 90 by identifying and addressing key security gaps.</p>
+<ul>
+<li>Tested applications with SonarQube (SAST) and Fortify (DAST).</li>
+<li>Manually penetration tested web applications and APIs with Burp Suite, covering authentication, authorisation and input validation.</li>
+<li>Ran PCI DSS ASV scans and network segmentation penetration tests.</li>
+<li>Assessed and prioritised risks with Tenable Vulnerability Management.</li>
+<li>Worked with infrastructure, application and development teams to fix findings.</li>
+</ul></article>
+<article><h3>Cybersecurity intern, National Small Industries Corporation (NSIC)</h3><p class="when">December 2023</p>
+<p>Assessed vulnerabilities, configured firewalls and monitored traffic for threats using Wireshark, Nmap, Metasploit, Snort, Burp Suite and Kleopatra.</p></article>
+</div></section>
+<section id="credentials"><h2>Credentials</h2><div>
+<article><h3>Certifications</h3><ul>
+<li>CompTIA Security+ (SY0-701), June 2026</li>
+<li>ISO/IEC 27001:2022 Lead Auditor, Intertek, February 2026</li>
+<li>Multi-Cloud Red Team Analyst (MCRTA), CyberWarFare Labs, February 2026</li>
+<li>Microsoft SC-200, in progress</li></ul></article>
+<article><h3>Education</h3><ul>
+<li>MSc Computer Science (Adaptive Cybersecurity), University of Galway, 2026 to 2027</li>
+<li>BTech Information Technology, Sri Venkateswara College of Engineering, 2021 to 2025, CGPA 8.3</li></ul></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="skills"><div><h3>Application security</h3><p class="chips"><span>SAST with SonarQube</span><span>DAST with Fortify</span><span>API security testing</span><span>Authentication and authorisation testing</span><span>Input validation testing</span></p></div><div><h3>Penetration testing</h3><p class="chips"><span>Web applications and APIs</span><span>Burp Suite</span><span>Metasploit</span><span>Nmap</span><span>Network segmentation testing</span><span>Multi-cloud red teaming</span></p></div><div><h3>Vulnerability management</h3><p class="chips"><span>Tenable</span><span>Vulnerability assessment</span><span>Risk prioritisation</span><span>PCI DSS ASV scans</span><span>Remediation support</span></p></div><div><h3>Network security</h3><p class="chips"><span>Firewall configuration</span><span>Traffic monitoring</span><span>Wireshark</span><span>Snort</span></p></div><div><h3>Compliance and audit</h3><p class="chips"><span>PCI DSS</span><span>ISO/IEC 27001:2022</span><span>Lead auditing</span></p></div><div><h3>Scripting and analysis</h3><p class="chips"><span>Python</span><span>Log analysis</span><span>Anomaly detection</span><span>Kleopatra</span></p></div><div><h3>Working with teams</h3><p class="chips"><span>Cross-team collaboration</span><span>Technical and business perspective</span><span>Analytical thinking</span></p></div></div></section>
+<section id="achievements"><h2>Achievements</h2><div><ul>
+<li>Finalist, PeCan+ Cyber Security CTF, PALS and Edith Cowan University, 2024</li>
+<li>Participant, YUKTHI CTF, Tamil Nadu Police, 2024</li>
+<li>Top 10 finalist, SIH internal hackathon, Sri Venkateswara College of Engineering, 2023</li></ul></div></section>
+<section id="projects"><h2>Projects</h2><div>
+<article><svg class="art" viewBox="0 0 200 90" aria-hidden="true"><circle cx='100' cy='45' r='38' stroke-dasharray='5 6'/><path d='M100 68s-17-16-17-28a17 17 0 0 1 34 0c0 12-17 28-17 28Z'/><circle cx='100' cy='40' r='5'/></svg><h3>Bailee and parolee monitoring dashboard</h3><p>Displays location, sign-in status and geofencing alerts for people on bail or parole.</p></article>
+<article><svg class="art" viewBox="0 0 200 90" aria-hidden="true"><path d='M20 20h70M20 35h50M20 50h62M20 65h40M105 55h20l10-35 12 55 9-20h24'/></svg><h3>Log analyser</h3><p>A Python script that analyses system logs and detects anomalies.</p></article>
+<article><svg class="art" viewBox="0 0 200 90" aria-hidden="true"><path d='M100 82V30M100 55C70 55 62 30 62 30s34-2 38 25ZM100 45c28 0 38-28 38-28s-34-4-38 28Z'/><circle cx='122' cy='30' r='4'/></svg><h3>Crop health monitoring system</h3><p>An AI-powered system for early detection of diseases in paddy crops.</p></article>
+</div></section>
+<section id="writing"><h2>Writing</h2><div>
+<h3>Thoughts Which Turned Into Poetry</h3><p class="when">Published on Amazon, July 2023</p>
+<p>A collection of 130 original poems. Sri Venkateswara College of Engineering recognised this creative and literary work.</p>
+</div></section>
+<section id="contact"><h2>Contact</h2><div>
+<p>Email: add your address</p><p>LinkedIn: add your profile link</p><p>GitHub: add your profile link</p>
+</div></section>
+</main>
+<footer class="wrap">Your Name</footer>
+<script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)document.querySelectorAll('#projects article').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(600px) rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*14}deg)`};c.onpointerleave=()=>c.style.transform=''})
+</script>
+<dialog id="pop" aria-labelledby="poph">
+<h2 id="poph">Get in touch</h2>
+<p><strong>Email</strong><br>add your address</p><p><strong>LinkedIn</strong><br>add your profile link</p><p><strong>GitHub</strong><br>add your profile link</p>
+<form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+const pop=document.getElementById('pop');
+document.getElementById('touch').onclick=e=>{if(pop.showModal){e.preventDefault();pop.showModal()}};
+pop.onclick=e=>{if(e.target===pop)pop.close()};
+</script>
+</body>
+</html>
